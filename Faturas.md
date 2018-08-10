@@ -17,7 +17,7 @@ Cria uma fatura para um cliente.
 
 ```
 {
-	"due_date":"2018-07-20",
+        "due_date":"2018-07-20",
 	"payment_type":"credit_card",
 	"customer_id":"1",
 	"invoiceItems": [
@@ -34,13 +34,13 @@ Cria uma fatura para um cliente.
 		}
 	],
 	
-	"holder_name": "Neide Santos",
+	"holder_name": "Bruno Santos",
 	"expiration_month": "03",
 	"expiration_year": "2019",
 	"security_code": "857",
 	"card_number": "5569117530337546",
-	"number_installments": "1",
-	"notification_url": "http://marketplace.brunoweblink.com/callback"
+	"number_installments": "2",
+	"notification_url": "http://www.seusite.com.br/retorno-fatura"
 }
 ```
 

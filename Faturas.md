@@ -12,11 +12,31 @@ Cada linha da fatura está obrigatoriamente associada a um produto do parceiro. 
 . Notificação através de webhooks de eventos de estorno, captura, confirmação, falha, disputa e chargeback de 
 transações
 
+## O objeto fatura
+
+<table>
+	<tbody>
+		<tr>
+			<td>due_date</td>
+			<td>(date) - Data de vencimento da fatura.</td>
+		</tr>
+		<tr>
+			<td>payment_type</td>
+			<td>(string) - (debit, credit, boleto, bank_account) - Métodos de pagamento aceitos. Os métodos de pagamento disponíveis podem variar de acordo com a localização. <b></b>.</td>
+		</tr>
+	</tbody>
+</table>
+
 ## Criar fatura tipo cartão de crédito
 Cria uma fatura para um cliente.
 
 ```
-{
+Curl --request POST\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/invoices/ \
+
+--data'{
         "due_date":"2018-07-20",
 	"payment_type":"credit_card",
 	"customer_id":"1",
@@ -41,7 +61,7 @@ Cria uma fatura para um cliente.
 	"card_number": "5569117530337546",
 	"number_installments": "2",
 	"notification_url": "http://www.seusite.com.br/retorno-fatura"
-}
+}'
 ```
 
 

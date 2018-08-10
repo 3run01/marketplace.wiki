@@ -5,8 +5,12 @@ Para criar um cliente você ter pelo menos uma dentre as informação a seguir: 
 ## Criar cliente
 Cria um objeto cliente
 ```
-POST /v1/marketplaces/{}/buyers
-{
+Curl --request POST\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url api/v1/customers \
+
+--data'{
     "first_name": "Bruno",
     "last_name" : "Santos",
     "email": "bruno@email.com",
@@ -14,20 +18,23 @@ POST /v1/marketplaces/{}/buyers
     "cpf_cnpj": "22239844411",
     "birthdate": "1992-01-01",
     "user_id": "1"
-}
+}'
 ```
 
 ## Alterar cliente
 Alterar os dados de um Cliente. Quaisquer parâmetros não informados não serão alterados.
 ```
-POST /api/v1/customers/{customer_id}
+Curl --request PUT\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/customers/{customer_id} \
 
-{
+--data '{
     "first_name": "Bruno",
     "last_name" : "Santos",
     "email": "bruno@email.com",
     "phone_number1": "96999999999",
     "cpf_cnpj": "22239844411",
     "birthdate": "1992-01-01"
-}
+}'
 ```

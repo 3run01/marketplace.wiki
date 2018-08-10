@@ -12,6 +12,37 @@ Cada linha da fatura está obrigatoriamente associada a um produto do parceiro. 
 . Notificação através de webhooks de eventos de estorno, captura, confirmação, falha, disputa e chargeback de 
 transações
 
+## Criar fatura tipo cartão de crédito
+Cria uma fatura para um cliente.
+
+```
+{
+	"due_date":"2018-07-20",
+	"payment_type":"credit_card",
+	"customer_id":"1",
+	"invoiceItems": [
+		{
+			"description":"item 1",
+			"amount": 2,
+			"price": 2
+		},
+		
+		{
+			"description":"item 2",
+			"amount": 1,
+			"price": 2
+		}
+	],
+	
+	"holder_name": "Neide Santos",
+	"expiration_month": "03",
+	"expiration_year": "2019",
+	"security_code": "857",
+	"card_number": "5569117530337546",
+	"number_installments": "1",
+	"notification_url": "http://marketplace.brunoweblink.com/callback"
+}
+```
 
 
 

@@ -38,3 +38,20 @@ Curl --request PUT\
     "birthdate": "1992-01-01"
 }'
 ```
+## Listar clientes
+Retorna uma lista com todos os clientes cadastrados em sua conta.
+
+```
+Curl --request GET\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/customers \
+```
+## Buscar cliente
+Retorna os dados de um cliente.
+```
+Curl --request GET\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/customers/{customer_id} \
+```

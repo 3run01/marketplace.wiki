@@ -14,4 +14,4 @@ Toda requisição recebida que não esteja criptografada será considerada compr
 A autenticação básica é trivial para usar nas bibliotecas de clients HTTP.
 Ferramentas como o CURL fornecem opções de linha de código.
 
->**NOTA** Você deverá salvar as suas chaves de API, independentemente de qualquer coisa. NÃO COMPARTILHE suas chaves de API com ninguém, nem mesmo nos canais de suporte da Zoop. Nenhum funcionário da Zoop está autorizado a pedir sua chave de API ou qualquer outro dado sensível!
+>**NOTA** Você deverá salvar as suas chaves de API, independentemente de qualquer coisa. NÃO COMPARTILHE suas chaves de API com ninguém, nem mesmo nos canais de suporte. Nenhum funcionário de nossa empresa está autorizado a pedir sua chave de API ou qualquer outro dado sensível!

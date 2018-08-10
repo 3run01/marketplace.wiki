@@ -22,7 +22,47 @@ transações
 		</tr>
 		<tr>
 			<td>payment_type</td>
-			<td>(string) - (debit, credit, boleto, bank_account) - Métodos de pagamento aceitos. Os métodos de pagamento disponíveis podem variar de acordo com a localização. <b></b>.</td>
+			<td>(string) - (debit, credit, boleto, bank_account) - Métodos de pagamento aceitos. Os métodos de pagamento disponíveis podem variar de acordo com a localização.</td>
+		</tr>
+		<tr>
+			<td>customer_id</td>
+			<td>(integer) - Indentificador ID do cliente já cadastrado em sua conta.</td>
+		</tr>
+		<tr>
+			<td>invoiceItems</td>
+			<td>(array) - Itens da fatura (description = string - Descrição do item), (amount = integer - Quantidade do item), (price = integer - valor unitário de venda do item. Ex: R$ 2,50 = 2.50 ou R$ 2,00 = 2).</td>
+		</tr>
+		<tr>
+			<td>invoiceItems</td>
+			<td>(array) - Itens da fatura (description = string - Descrição do item), (amount = integer - Quantidade do item), (price = integer - valor unitário de venda do item. Ex: R$ 2,50 = 2.50 ou R$ 2,00 = 2).</td>
+		</tr>
+		<tr>
+			<td>holder_name</td>
+			<td>(string) - Nome impresso do dono no cartão de crédito.</td>
+		</tr>
+		<tr>
+			<td>expiration_month</td>
+			<td>(string) - Mês de vencimento do cartão.</td>
+		</tr>
+		<tr>
+			<td>expiration_year</td>
+			<td>(string) - Ano de vencimento do cartão.</td>
+		</tr>
+		<tr>
+			<td>security_code</td>
+			<td>(string) - Código de segurança do cartão.</td>
+		</tr>
+		<tr>
+			<td>card_number</td>
+			<td>(string) - Número do cartão.</td>
+		</tr>
+		<tr>
+			<td>number_installments</td>
+			<td>(string) - Quantidade de parcelamento da fatura.</td>
+		</tr>
+		<tr>
+			<td>notification_url</td>
+			<td>(string) - URL de notificação da fatura para retorno automático.</td>
 		</tr>
 	</tbody>
 </table>

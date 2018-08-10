@@ -1,3 +1,0 @@
-Serviço que disponibiliza gestão de faturas de cobrança, através da emissão de faturas com pagamento através de cartão de crédito, boleto. A fatura totaliza, em valores financeiros, mercadorias ou serviços que serão cobrados do cliente. Uma fatura pode conter vários itens: "Assinatura mensal", "Suporte técnico adicional", "Mensagens enviadas", etc.
-
-Cada linha da fatura está obrigatoriamente associada a um produto do parceiro. Faturas podem existir independente de assinaturas e neste caso elas são chamadas de "faturas avulsas" e são ligadas diretamente ao cliente. 

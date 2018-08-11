@@ -71,7 +71,7 @@ Curl --request PUT\
 --header "Content-Type: application/json" \
 --Authorization Bearer SEU TOKEN \
 --url api/v1/plans \
---data'--data'{
+--data'{
 	"frequency":"monthly",
 	"amount":"15",
 	"description": "DESCRIÇÃO DO PLANO",

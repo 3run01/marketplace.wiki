@@ -8,8 +8,7 @@ Cada linha da fatura está obrigatoriamente associada a um produto do parceiro. 
 * Geração de recebíveis e liquidação direta para o vendedor;
 * Suporte a cobrança em conta digital com cartões tokenizados no marketplace ou usando saldo de conta;
 * Serviço de listagem e gestão dos dados de transações;
-
-. Notificação através de webhooks de eventos de estorno, captura, confirmação, falha, disputa e chargeback de 
+* Notificação através de webhooks de eventos de estorno, captura, confirmação, falha, disputa e chargeback de 
 transações
 
 ## O objeto fatura

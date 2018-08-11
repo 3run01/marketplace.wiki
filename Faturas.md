@@ -67,7 +67,7 @@ transações
 </table>
 
 ## Criar fatura tipo cartão de crédito
-Cria uma fatura para um cliente.
+Cria uma fatura para um cliente com método de pagamento cartão de crédito.
 
 ```
 Curl --request POST\
@@ -102,6 +102,62 @@ Curl --request POST\
 	"notification_url": "http://www.seusite.com.br/retorno-fatura"
 }'
 ```
+## Criar fatura tipo boleto
+Cria uma fatura para um cliente com método de pagamento Boleto.
+```
+Curl --request POST\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/invoices/ \
 
+{
+	"due_date":"2018-01-01",
+	"payment_type":"boleto",
+	"customer_id":"5",
+	"invoiceItems": [
+		{
+			"description":"item 1",
+			"amount": 2,
+			"price": 1000
+		},
+		
+		{
+			"description":"item 2",
+			"amount": 1,
+			"price": 1000
+		}
+	]
+}
+```
 
+## Atualizar fatura
+Atualiza dados da fatura como vencimento.
+```
+Curl --request PUT\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/invoices/ \
+{
+	"due_date":"2018-07-22"
+}
+```
+
+## Listar faturas
+Retorna todas as as faturas geradas em sua conta.
+```
+Curl --request GET\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/invoices/ \
+
+```
+
+## Buscar fatura
+Retorna os dados de uma Fatura.
+```
+Curl --request GET\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url /api/v1/invoices/{invoice_id} \
+```
 

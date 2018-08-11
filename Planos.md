@@ -45,13 +45,14 @@ Planos são gerenciados por marketplace, sendo possível criar múltiplos planos
 </table>
 
 ## Criar plano
+Cria um objeto plano.
 ```
 Curl --request POST\
 --header "Content-Type: application/json" \
 --Authorization Bearer SEU TOKEN \
 --url api/v1/plans \
 
-{
+--data'{
 	"frequency":"monthly",
 	"amount":"10",
 	"description": "DESCRIÇÃO DO PLANO",
@@ -61,6 +62,50 @@ Curl --request POST\
 	"tolerance_period":"0",
 	"duration":"0",
 	"currency":"BRL"
-	
-}
+}'
+```
+## Alterar plano
+Altera um objeto plano
+```
+Curl --request PUT\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url api/v1/plans \
+--data'--data'{
+	"frequency":"monthly",
+	"amount":"15",
+	"description": "DESCRIÇÃO DO PLANO",
+	"name": "NOME DO PLANO",
+	"interval": "1",
+	"grace_period" : "0",
+	"tolerance_period":"0",
+	"duration":"0",
+	"currency":"BRL"
+}'
+
+```
+
+## Buscar plano
+Retorna um objeto plano.
+```
+Curl --request GET\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url api/v1/plans/{plan_id} \
+```
+## Listar planos
+Lista todos os planos cadastrado em sua conta.
+```
+Curl --request GET\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url api/v1/plans/ \
+```
+## Remover plano
+Remove um objeto plano
+```
+Curl --request DELETE\
+--header "Content-Type: application/json" \
+--Authorization Bearer SEU TOKEN \
+--url api/v1/plans/{plan_id} \
 ```

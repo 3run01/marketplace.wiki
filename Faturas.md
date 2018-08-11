@@ -110,7 +110,7 @@ Curl --request POST\
 --Authorization Bearer SEU TOKEN \
 --url /api/v1/invoices/ \
 
-{
+--data'{
 	"due_date":"2018-01-01",
 	"payment_type":"boleto",
 	"customer_id":"5",
@@ -127,7 +127,7 @@ Curl --request POST\
 			"price": 1000
 		}
 	]
-}
+}'
 ```
 
 ## Atualizar fatura
@@ -137,9 +137,9 @@ Curl --request PUT\
 --header "Content-Type: application/json" \
 --Authorization Bearer SEU TOKEN \
 --url /api/v1/invoices/ \
-{
+--data'{
 	"due_date":"2018-07-22"
-}
+}'
 ```
 
 ## Listar faturas
